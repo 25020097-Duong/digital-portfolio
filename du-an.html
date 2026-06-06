@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Dự Án</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; color: #2d3748; line-height: 1.6; }
+        .wrapper { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        
+        header { background: #fff; padding: 40px 0; border-bottom: 1px solid #e2e8f0; text-align: center; }
+        header h1 { font-size: 2rem; color: #1a202c; font-weight: 700; }
+        header p { color: #718096; margin-top: 5px; }
+
+        nav { background: #fff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 100; }
+        nav .nav-container { display: flex; justify-content: center; list-style: none; }
+        nav a { display: block; padding: 18px 30px; color: #4a5568; text-decoration: none; font-weight: 500; }
+        nav a:hover { color: #3182ce; }
+        nav a.active { color: #3182ce; border-bottom: 2px solid #3182ce; font-weight: 600; }
+
+        main { margin: 40px 0; }
+        .page-title { font-size: 1.5rem; color: #1a202c; margin-bottom: 10px; }
+        .page-desc { color: #718096; margin-bottom: 30px; }
+
+        /* Bố cục lưới (Grid) giúp các bài tập xếp đều nhau cực kỳ dễ nhìn */
+        .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 25px; }
+        .project-card { background: #fff; padding: 25px; border-radius: 10px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.03); display: flex; flex-direction: column; justify-content: space-between; }
+        .project-card h3 { font-size: 1.15rem; color: #1a202c; margin-bottom: 5px; }
+        .project-tag { font-size: 0.8rem; color: #3182ce; font-weight: 600; text-transform: uppercase; margin-bottom: 12px; letter-spacing: 0.5px; }
+        .project-card p { font-size: 0.92rem; color: #4a5568; margin-bottom: 12px; text-align: justify; }
+        
+        /* Nút bấm xem tài liệu tinh tế */
+        .btn-view { display: inline-block; width: 100%; text-align: center; background: #edf2f7; color: #2d3748; text-decoration: none; padding: 10px 0; border-radius: 6px; font-size: 0.9rem; font-weight: 500; margin-top: 15px; transition: background 0.2s; }
+        .btn-view:hover { background: #e2e8f0; color: #1a202c; }
+
+        footer { text-align: center; padding: 30px 0; color: #a0aec0; font-size: 0.85rem; border-top: 1px solid #e2e8f0; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="wrapper">
+            <h1>DIGITAL PORTFOLIO</h1>
+            <p>Hồ sơ năng lực số môn học Nhập môn Công nghệ số & Ứng dụng AI</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="wrapper">
+            <ul class="nav-container">
+                <li><a href="index.html">Giới Thiệu</a></li>
+                <li><a href="du-an.html" class="active">Trang Dự Án</a></li>
+                <li><a href="tong-ket.html">Trang Tổng Kết</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="wrapper">
+        <h2 class="page-title">Sản Phẩm & Bài Tập Thành Phần</h2>
+        <p class="page-desc">Hệ thống hóa toàn bộ các kết quả bài tập thực hành cá nhân theo tiến độ môn học:</p>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Bài Thực Hành 1 (Mục 1.4)</div>
+                    <h3>Máy tính và các thiết bị ngoại vi</h3>
+                    <p style="margin-top:10px;"><strong>Mục tiêu:</strong> Làm chủ kỹ năng quản lý, phân loại dữ liệu và tổ chức thư mục học tập logic.</p>
+                    <p><strong>Kết quả đạt được:</strong> Thiết lập hệ thống cây thư mục lưu trữ học tập đồng bộ trên máy tính cá nhân, chuẩn hóa quy trình đặt tên tệp văn bản hành chính.</p>
+                </div>
+                <a href="https://docs.google.com/document/d/1s8i3r_N2ohTMOW_-FXHSP3Iqn8x3hHTQ/edit?usp=sharing&ouid=109425230690416689596&rtpof=true&sd=true" class="btn-view" target="_blank">Truy cập ảnh minh chứng thư mục</a>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Bài Thực Hành 2 (Mục 2.4)</div>
+                    <h3>Khai thác dữ liệu & Thông tin học thuật</h3>
+                    <p style="margin-top:10px;"><strong>Mục tiêu:</strong> Định vị và chọn lọc các nguồn tri thức khoa học chính thống, đáng tin cậy.</p>
+                    <p><strong>Kết quả đạt được:</strong> Sử dụng thành thạo các toán tử nâng cao trên Google Scholar để tìm tài liệu nghiên cứu và hoàn thiện bảng tiêu chí đánh giá uy tín nguồn tài liệu.</p>
+                </div>
+                <a href="https://docs.google.com/document/d/17fCIy_NvBpnbsp49bjDLzpY9QS4H0_ce/edit?usp=sharing&ouid=109425230690416689596&rtpof=true&sd=true" class="btn-view" target="_blank">Xem bảng đánh giá tài liệu (PDF)</a>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Bài Thực Hành 3 (Mục 3.4)</div>
+                    <h3>Tổng quan về Trí tuệ nhân tạo</h3>
+                    <p style="margin-top:10px;"><strong>Mục tiêu:</strong> Ứng dụng kỹ nghệ gợi ý (Prompt Engineering) để làm chủ và khai thác các mô hình AI.</p>
+                    <p><strong>Kết quả đạt được:</strong> Thiết lập cấu trúc bảng đối chiếu chi tiết chất lượng câu trả lời của AI trước và sau khi tối ưu hóa câu lệnh điều hướng.</p>
+                </div>
+                <a href="https://docs.google.com/document/d/1l1cNx1f7vMPquHmY-8sPfxPmIU_VVF30/edit?usp=sharing&ouid=109425230690416689596&rtpof=true&sd=true" class="btn-view" target="_blank">Xem bảng thiết kế cấu trúc Prompt</a>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Bài Thực Hành 4 (Mục 4.4)</div>
+                    <h3>Giao tiếp và hợp tác trong môi trường số</h3>
+                    <p style="margin-top:10px;"><strong>Mục tiêu:</strong> Tối ưu hóa hiệu suất điều phối dự án nhóm và tương tác từ xa trực tuyến.</p>
+                    <p><strong>Kết quả đạt được:</strong> Ứng dụng triển khai không gian làm việc số (Notion/Trello) để quản lý tiến độ, chia nhỏ tác vụ và phân quyền thành viên minh bạch.</p>
+                </div>
+                <a href="https://docs.google.com/document/d/1zWxdKd6C2wBfoyTtnw7JwdhicstPyzcP/edit?usp=sharing&ouid=109425230690416689596&rtpof=true&sd=true" class="btn-view" target="_blank">Kiểm tra không gian cộng tác nhóm</a>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Bài Thực Hành 5 (Mục 5.4)</div>
+                    <h3>Sáng tạo nội dung số</h3>
+                    <p style="margin-top:10px;"><strong>Mục tiêu:</strong> Kết hợp hài hòa tư duy thẩm mỹ cá nhân và sức mạnh từ AI tạo sinh để làm sản phẩm truyền thông.</p>
+                    <p><strong>Kết quả đạt được:</strong> Thiết kế và xuất bản thành công sản phẩm truyền thông kỹ thuật số hoàn chỉnh (Hình ảnh / Video / Kịch bản ngắn) dựa trên các công cụ trợ lý AI.</p>
+                </div>
+                <a href="https://docs.google.com/document/d/1YyiQKvpdHtHqly8OrR5OTPIjWjDTP-kg/edit?usp=sharing&ouid=109425230690416689596&rtpof=true&sd=true" class="btn-view" target="_blank">Xem sản phẩm sáng tạo hoàn thiện</a>
+            </div>
+
+            <div class="project-card">
+                <div>
+                    <div class="project-tag">Bài Thực Hành 6 (Mục 6.4)</div>
+                    <h3>An toàn & Liêm chính trong môi trường số</h3>
+                    <p style="margin-top:10px;"><strong>Mục tiêu:</strong> Định hình ý thức đạo đức và trách nhiệm học thuật cá nhân khi khai thác công nghệ mới.</p>
+                    <p><strong>Kết quả đạt được:</strong> Xây dựng bộ quy tắc ứng xử cá nhân khi trích dẫn, kiểm định thông tin từ AI nhằm ngăn ngừa tuyệt đối hành vi đạo văn.</p>
+                </div>
+                <a href="https://drive.google.com/file/d/1a0wCxNkvicm87zLJ1g0-n3QlAz8KecSB/view?usp=sharing" class="btn-view" target="_blank">Xem bản cam kết liêm chính học thuật</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Thiết kế tối giản bởi Sinh viên UET.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Giới Thiệu</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; color: #2d3748; line-height: 1.6; }
+        .wrapper { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header tối giản */
+        header { background: #fff; padding: 40px 0; border-bottom: 1px solid #e2e8f0; text-align: center; }
+        header h1 { font-size: 2rem; color: #1a202c; font-weight: 700; letter-spacing: -0.5px; }
+        header p { color: #718096; margin-top: 5px; font-size: 1rem; }
+
+        /* Navigation tối giản, tinh tế */
+        nav { background: #fff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 100px; }
+        nav .nav-container { display: flex; justify-content: center; list-style: none; }
+        nav a { display: block; padding: 18px 30px; color: #4a5568; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: all 0.2s; }
+        nav a:hover { color: #3182ce; }
+        nav a.active { color: #3182ce; border-bottom: 2px solid #3182ce; font-weight: 600; }
+
+        /* Khung nội dung chính */
+        main { margin: 40px 0; }
+        .card { background: #fff; padding: 35px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+        h2 { font-size: 1.5rem; color: #1a202c; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #edf2f7; }
+        h3 { font-size: 1.15rem; color: #2b6cb0; margin: 25px 0 10px 0; }
+        p { margin-bottom: 15px; color: #4a5568; text-align: justify; }
+        ul { padding-left: 20px; margin-bottom: 15px; color: #4a5568; }
+        li { margin-bottom: 8px; }
+
+        /* Bảng thông tin cá nhân sạch sẽ */
+        .info-table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        .info-table td { padding: 12px 0; border-bottom: 1px solid #f7fafc; }
+        .info-table td.label { font-weight: 600; color: #4a5568; width: 25%; }
+        
+        footer { text-align: center; padding: 30px 0; color: #a0aec0; font-size: 0.85rem; border-top: 1px solid #e2e8f0; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="wrapper">
+            <h1>DIGITAL PORTFOLIO</h1>
+            <p>Hồ sơ năng lực số môn học Nhập môn Công nghệ số & Ứng dụng AI</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="wrapper">
+            <ul class="nav-container">
+                <li><a href="index.html" class="active">Giới Thiệu</a></li>
+                <li><a href="du-an.html">Trang Dự Án</a></li>
+                <li><a href="tong-ket.html">Trang Tổng Kết</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="wrapper">
+        <div class="card">
+            <h2>Hồ Sơ Cá Nhân</h2>
+            <table class="info-table">
+                <tr>
+                    <td class="label">Họ và tên:</td>
+                    <td>Phạm Tùng Dương</td>
+                </tr>
+                <tr>
+                    <td class="label">Mã số sinh viên:</td>
+                    <td>25020097</td>
+                </tr>
+                <tr>
+                    <td class="label">Lớp khóa học:</td>
+                    <td>K70I-IT5 - Đại học Công nghệ (UET)</td>
+                </tr>
+                <tr>
+                    <td class="label">Lĩnh vực quan tâm:</td>
+                    <td>Phát triển và Lập trình Game (Game Development), Thiết kế cơ chế Gameplay, Đồ họa máy tính & Ứng dụng AI trong tối ưu hóa Logic Game.</td>
+                </tr>
+            </table>
+
+            <h3>Định hướng và Mục tiêu học tập</h3>
+            <p>Chủ động tiếp cận kiến thức cốt lõi về kỷ nguyên số, rèn luyện tư duy giải quyết bài toán thực tế bằng công nghệ và tối ưu hóa hiệu suất làm việc thông qua các mô hình AI tạo sinh thông minh. Hướng tới mục tiêu trở thành một kỹ sư phần mềm chuyên sâu có năng lực thích ứng nhanh trong môi trường số dịch chuyển liên tục.</p>
+
+            <h3>Mục tiêu xây dựng Portfolio</h3>
+            <ul>
+                <li>Hệ thống hóa toàn bộ các minh chứng thực hành từ Bài 1 đến Bài 6 một cách trực quan, khoa học.</li>
+                <li>Tạo không gian số chuyên nghiệp giúp Thầy/Cô và bạn bè dễ dàng theo dõi, kiểm tra kết quả bài tập.</li>
+                <li>Tự đánh giá sự phát triển năng lực của bản thân trong suốt tiến trình tham gia học phần.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Thiết kế tối giản bởi Sinh viên UET.</p>
+    </footer>
+
+</body>
+</html>
